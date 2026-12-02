@@ -2958,7 +2958,6 @@ Node   63:
 Node   64:
 
 NODE_LARGE_HULL step 0.000000
-NODE_LARGE_HULL step 0.000000
 NODE_SMALL_HULL step 0.000000
 Rejected Node  69 - Unreachable by Any Hull
 NODE_LARGE_HULL step 0.000000
@@ -3501,14 +3500,13 @@ Rejected Node  80 - Unreachable by Any Hull
 NODE_LARGE_HULL step 0.000000
 NODE_LARGE_HULL step 0.000000
 NODE_LARGE_HULL step 0.000000
-NODE_SMALL_HULL step 0.000000
-Rejected Node  64 - Unreachable by Any Hull
+NODE_HUMAN_HULL step 0.000000
 NODE_LARGE_HULL step 0.000000
 NODE_SMALL_HULL step 0.000000
 Rejected Node  66 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
 NODE_SMALL_HULL step 0.000000
 Rejected Node  68 - Unreachable by Any Hull
-NODE_LARGE_HULL step 0.000000
 -------------------------------------------------------------------------------
 Node   97:
 
@@ -4142,6 +4140,7 @@ Node  96:
 REJECTED NODE  95 through Node  94, Dot = 0.999528
 REJECTED NODE  62 through Node  61, Dot = 0.999862
 REJECTED NODE  69 through Node  59, Dot = 0.999532
+REJECTED NODE  65 through Node  64, Dot = 0.999986
 ----------------------------------------------------------------------------
 
 Node  97:
@@ -4256,7 +4255,7 @@ WARNING: Node  38 does not connect back to Node  55
 WARNING: Node  52 does not connect back to Node  56
 WARNING: Node  57 does not connect back to Node  58
 WARNING: Node  58 does not connect back to Node  62
-WARNING: Node  59 does not connect back to Node  74
+WARNING: Node  83 does not connect back to Node  74
 WARNING: Node  92 does not connect back to Node  89
 WARNING: Node  93 does not connect back to Node  95
 WARNING: Node  98 does not connect back to Node 100

@@ -1,5 +1,5 @@
 Node Graph Report for map:  waterworks_penta.bsp
-16 Total Nodes
+17 Total Nodes
 
 Node#            0
 Location      2688,2672,1396
@@ -93,6 +93,12 @@ HintYaw:      0.000000
 -------------------------------------------------------------------------------
 Node#           15
 Location      2464,1744,1396
+HintType:        0
+HintActivity:    0
+HintYaw:      0.000000
+-------------------------------------------------------------------------------
+Node#           16
+Location      2240,1744,1396
 HintType:        0
 HintActivity:    0
 HintYaw:      0.000000
@@ -222,6 +228,7 @@ Node #  11:
   10
   12
   15
+  16
 ----------------------------------------------------------------------------
 Node #  12:
 
@@ -231,6 +238,7 @@ Node #  12:
   10
   11
   15
+  16
 ----------------------------------------------------------------------------
 Node #  13:
 
@@ -257,9 +265,16 @@ Node #  15:
    9
   11
   12
+  16
+----------------------------------------------------------------------------
+Node #  16:
+
+  11
+  12
+  15
 ----------------------------------------------------------------------------
 
- 108 Total Initial Connections -   10 Maximum connections for a single node.
+ 114 Total Initial Connections -   10 Maximum connections for a single node.
 ----------------------------------------------------------------------------
 
 
@@ -397,6 +412,8 @@ Node   11:
 
 NODE_SMALL_HULL step 0.000000
 Rejected Node   7 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  16 - Unreachable by Any Hull
 NODE_LARGE_HULL step 0.000000
 NODE_SMALL_HULL step 0.000000
 Rejected Node   9 - Unreachable by Any Hull
@@ -408,6 +425,8 @@ Node   12:
 
 NODE_SMALL_HULL step 0.000000
 Rejected Node   7 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
+Rejected Node  16 - Unreachable by Any Hull
 NODE_LARGE_HULL step 0.000000
 NODE_LARGE_HULL step 0.000000
 NODE_SMALL_HULL step 0.000000
@@ -442,6 +461,14 @@ Rejected Node   8 - Unreachable by Any Hull
 NODE_LARGE_HULL step 0.000000
 NODE_SMALL_HULL step 0.000000
 Rejected Node   9 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
+NODE_LARGE_HULL step 0.000000
+-------------------------------------------------------------------------------
+Node   16:
+
+NODE_SMALL_HULL step 0.000000
+Rejected Node  11 - Unreachable by Any Hull
+NODE_LARGE_HULL step 0.000000
 NODE_LARGE_HULL step 0.000000
 -------------------------------------------------------------------------------
 
@@ -532,6 +559,9 @@ Node  15:
 REJECTED NODE  11 through Node  12, Dot = 0.999780
 ----------------------------------------------------------------------------
 
+Node  16:
+----------------------------------------------------------------------------
+
 
 
 -------------------------------------------------------------------------------
@@ -539,15 +569,16 @@ Link Pairings:
 WARNING: Node   5 does not connect back to Node   7
 WARNING: Node  11 does not connect back to Node   9
 WARNING: Node  13 does not connect back to Node   9
-WARNING: Node  12 does not connect back to Node  15
-WARNING: Node  13 does not connect back to Node  15
 WARNING: Node  10 does not connect back to Node  15
-WARNING: Node  11 does not connect back to Node  15
+WARNING: Node  12 does not connect back to Node  16
+WARNING: Node  13 does not connect back to Node  16
+WARNING: Node  10 does not connect back to Node  16
+WARNING: Node  11 does not connect back to Node  16
 -------------------------------------------------------------------------------
 
 
 -------------------------------------------------------------------------------
-Total Number of Connections in Pool: 37
+Total Number of Connections in Pool: 40
 -------------------------------------------------------------------------------
-Connection Pool: 888 bytes
+Connection Pool: 960 bytes
 -------------------------------------------------------------------------------

@@ -720,6 +720,7 @@ Node #  12:
   10
   11
   13
+  14  Entity on connection: func_wall, name:   Model: *237
   15  Entity on connection: func_wall, name:   Model: *58
   16
   17
@@ -743,6 +744,7 @@ Node #  14:
 
   10  Entity on connection: func_wall, name:   Model: *58
   11  Entity on connection: func_wall, name:   Model: *58
+  12  Entity on connection: func_wall, name:   Model: *237
   13
   15
   16
@@ -1648,7 +1650,7 @@ Node #  88:
   31
 ----------------------------------------------------------------------------
 
- 840 Total Initial Connections -   20 Maximum connections for a single node.
+ 842 Total Initial Connections -   20 Maximum connections for a single node.
 ----------------------------------------------------------------------------
 
 
@@ -1870,6 +1872,8 @@ Rejected Node  10 - Unreachable by Any Hull
 NODE_SMALL_HULL step 0.000000
 Rejected Node  13 - Unreachable by Any Hull
 NODE_SMALL_HULL step 0.000000
+Rejected Node  14 - Unreachable by Any Hull
+NODE_SMALL_HULL step 0.000000
 Rejected Node  15 - Unreachable by Any Hull
 -------------------------------------------------------------------------------
 Node   13:
@@ -1896,6 +1900,8 @@ Rejected Node  17 - Unreachable by Any Hull
 NODE_SMALL_HULL step 0.000000
 Rejected Node  16 - Unreachable by Any Hull
 NODE_LARGE_HULL step 0.000000
+NODE_SMALL_HULL step 0.000000
+Rejected Node  12 - Unreachable by Any Hull
 -------------------------------------------------------------------------------
 Node   15:
 
